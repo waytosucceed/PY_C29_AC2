@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python -Activities</title>
+    <link rel="icon" type="image/x-icon" href="./logo/Logo.png" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    #showImageBtn {
+        /* display: inline-block; */
+        padding: 10px 20px;
+        background-color: #007bff;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 5px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        transition: background-color 0.3s ease;
+        font-weight: bold;
+        font-size: 0.9rem;
+    }
+
+    .hidden-content {
+        display: none;
+    }
+</style>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Mini Activity</p> -->
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Activity Template
+        👉🏽<a href="https://colab.research.google.com/drive/12e-rqyUGGtF87aHR5eNSt17EoD48ejs0?usp=sharing"
+            target="_blank" class="button">Open Template</a>
+    </p>
+    <section style="text-align: center; font-size: 1.5rem; margin: 0 auto; width: 90%; padding: 2%;">
+        <p style=" font-size: 1.7rem; font-weight: bold; ">Activity 1</p>
+        You're the official Bug Hunter, called in to fix systems crashing due to unexpected user inputs in a Café.
+
+    </section>
+
+    <main style="width: 90%;">
+
+        <section id="activity1">
+            <h2>
+                Task 1: Menu Trouble
+            </h2>
+            <p>
+                You walk into the Café and see a broken menu. Can you find the bug?
+                <img src="./images/1.png" alt="">
+
+            </p>
+
+
+            <button class="show-answer-btn" id="show-answer-btn1">Show Code</button><br>
+            <img src="./images/2.png" class="answer-img" id="answer-img1" alt="Code example for printing even numbers"
+                style="max-width: 100%; display: none;">
+        </section>
+
+        <section id="activity2">
+            <h2>Task 2: Bill Split Gone Wrong
+            </h2>
+            <p>
+
+                A customer’s total bill is $500, and they want to split it among a group. <br>
+                But they forgot to mention how many people are in the group. <br><br>
+
+                Your task is to modify the code:
+
+            <ul>
+                <li> Handle any exceptions using a try-except block.</li>
+                <li> Display: “Please enter a valid input.” if any exceptions arise.</li>
+
+            </ul>
+            <img style="width: 100%;" src="./images/3.png" alt="">
+            </p>
+            <button class="show-answer-btn" id="show-answer-btn2">Show Code</button><br>
+            <img src="./images/4.png" class="answer-img" id="answer-img2" alt="Code example for calculating total price"
+                style="max-width: 100%; display: none;">
+        </section>
+
+        <section id="activity3">
+            <h2>Task 3: Friendly Error Display
+            </h2>
+            <p>
+                Baristas want to see what exactly went wrong during billing instead of a generic error. <br>
+
+                Your task is to update your except block in the previous step to store the exception using ‘as e’ and
+                print: <br>
+
+                "Error detail:" followed by the actual error message.
+
+
+            </p>
+
+
+            <button class="show-answer-btn" id="show-answer-btn3">Show Code</button><br>
+            <img src="./images/5.png" class="answer-img" id="answer-img3"
+                alt="Code example for printing letters in uppercase" style="max-width: 100%; display: none;">
+        </section>
+
+        <section id="activity4">
+            <h2>Task 4: Bug in Daily Target Calculator
+            </h2>
+            <p>
+                The Café needs to distribute today’s sales target equally among its staff. The manager enters: <br>
+            <ul>
+                <li>The total sales target for the day</li>
+                <li>The number of employees working today</li>
+            </ul>
+            But sometimes:
+            <ul>
+                <li>
+                    They type words like "five" instead of 5 (ValueError)
+                </li>
+                <li>
+                    They accidentally enter 0 employees (ZeroDivisionError)
+                </li>
+            </ul>
+            Your task is to:
+            <ul>
+                <li>
+                    Use two separate except blocks for ValueError and ZeroDivisionError.</li>
+                <li> Show these messages:
+                    <ul>
+                        <li> For ValueError: "Please enter numbers only!"
+                        </li>
+                        <li>
+                            For ZeroDivisionError: "Number of employees can’t be zero!”</li>
+                    </ul>
+                </li>
+            </ul>
+            <img style="width: 100%;" src="./images/6.png" alt="">
+
+            </p>
+
+
+            <button class="show-answer-btn" id="show-answer-btn4">Show Code</button><br>
+            <img src="./images/7.png" class="answer-img" id="answer-img4"
+                alt="Code example for printing letters in uppercase" style="max-width: 100%; display: none;">
+        </section>
+
+        <section id="activity5">
+            <h2>Task 5</h2>
+            <p>
+                Modify the code from the previous task to use a single except block with a tuple to catch both
+                ValueError and ZeroDivisionError together and print “Something went wrong!”
+
+            </p>
+
+
+            <button class="show-answer-btn" id="show-answer-btn5">Show Code</button><br>
+            <img src="./images/8.png" class="answer-img" id="answer-img5"
+                alt="Code example for printing letters in uppercase" style="max-width: 100%; display: none;">
+        </section>
+
+        <section id="activity6">
+            <h2>Task 6: Happy Path with Else</h2>
+            <p>
+
+                Let’s make the success route more readable. <br>
+
+                Your task is to:
+            <ul>
+                <li>Add an else block to Task 5.</li>
+                <li>Inside the else, display: "Target per person calculated successfully!"</li>
+            </ul>
+
+            </p>
+
+
+            <button class="show-answer-btn" id="show-answer-btn6">Show Code</button><br>
+            <img src="./images/9.png" class="answer-img" id="answer-img6"
+                alt="Code example for printing letters in uppercase" style="max-width: 100%; display: none;">
+        </section>
+
+        <section id="activity7">
+            <h2>Task 7: No Matter What
+            </h2>
+            <p>
+                We need a message that always shows, even if something breaks. <br>
+
+                Your task is to:
+            <ul>
+                <li>Add a finally block to the previous code.</li>
+                <li>Always display: "Thank you for using the Café calculator."</li>
+            </ul>
+
+            </p>
+
+
+            <button class="show-answer-btn" id="show-answer-btn7">Show Code</button><br>
+            <img src="./images/10.png" class="answer-img" id="answer-img7"
+                alt="Code example for printing letters in uppercase" style="max-width: 100%; display: none;">
+        </section>
+    </main>
+
+
+    <section style="text-align: center; font-size: 1.5rem; margin: 0 auto; width: 90%; padding: 2%;">
+        <p style=" font-size: 1.7rem; font-weight: bold; ">Activity 2</p>
+        <p style="font-size: 1.5rem;">
+            In this activity, you will build a simple currency converter that helps convert an amount in USD to
+            another
+            currency. You’ve been provided a dictionary of some currency codes and their conversion rates against
+            USD.
+
+        <p style="font-size: 1.5rem; margin-bottom: 0; text-align: left;">
+            Your task is to write a program that calculates the converted amount and handles these errors gracefully
+            using a
+            try–except block:
+        </p>
+        <ul style=" font-size: 1.5rem; margin-bottom: 0; text-align: left;">
+            <li>When users enter words instead of numbers (e.g., “ten” instead of 10)</li>
+            <li> Enter an invalid currency code (e.g., “XYZ”)</li>
+        </ul>
+        <p style=" font-size: 1.5rem; margin-bottom: 0; text-align: left;">
+            Here are the steps you need to follow:
+        </p>
+
+        <div style="text-align: left;">
+
+            <u><b>Step 1:</b> Greet the user <br></u>
+            Print a welcome message. <br><br>
+            <u> <b>Step 2: </b>Ask for inputs <br></u>
+            Ask the user to enter a currency code and an amount in USD and store them in variables currency and
+            amount, respectively. <br><br>
+
+            <u> <b>Step 3:</b> Wrap risky code in a try block <br></u>
+            Inside a try block:
+            <ul>
+                <li>Convert the amount to a float.</li>
+                <li> Use the currency code to look up the rate from the dictionary.</li>
+                <li> Multiply the amount by the conversion rate and print the result.</li>
+            </ul>
+
+            <u><b>Step 4:</b> Handle exceptions</u>
+            <br>
+
+            Below the try block, add an except block. Inside the except block, display the following message:
+            <br><br>
+            <!-- <img style="width: 100%;" src="./images/11.png" alt=""> -->
+            </p>
+            <button class="show-answer-btn" id="show-answer-btn8">Show Code</button><br>
+            <img src="./images/11.png" class="answer-img" id="answer-img8"
+                alt="Code example for printing letters in uppercase" style="max-width: 100%; display: none;">
+        </div>
+
+    </section>
+
+    <br>
+
+    <button class="challenge-btn" onclick="window.location.href='challenges.html'">Challenges</button>
+    <br> <br>
+    <script>
+
+        document.addEventListener('DOMContentLoaded', function () {
+            for (let i = 1; i <= 13; i++) {
+                const showAnswerBtn = document.getElementById('show-answer-btn' + i);
+                const img = document.getElementById('answer-img' + i);
+
+                // Create the container div
+                const container = document.createElement('div');
+                container.classList.add('image-container');
+                img.parentNode.insertBefore(container, img);
+                container.appendChild(img);
+
+                // Create the full-screen icon
+                const icon = document.createElement('span');
+                icon.classList.add('fullscreen-icon');
+                icon.innerHTML = '⛶';
+                icon.style.color = 'white';
+                icon.style.display = 'none'; // Initially hide the icon
+                container.appendChild(icon);
+
+                // Event listener to show/hide image and icon
+                showAnswerBtn.addEventListener('click', function () {
+                    if (img.style.display === 'none' || img.style.display === '') {
+                        img.style.display = 'block';
+                        icon.style.display = 'block'; // Show the icon when the image is displayed
+                        this.textContent = 'Hide Code';
+                    } else {
+                        img.style.display = 'none';
+                        icon.style.display = 'none'; // Hide the icon when the image is hidden
+                        this.textContent = 'Show Code';
+                    }
+                });
+
+                // Add full-screen functionality
+                icon.addEventListener('click', function () {
+                    openFullscreen(img.src);
+                });
+
+                img.style.display = 'none'; // Initially hide the image
+            }
+        });
+
+    
+        function openFullscreen(imageSrc) {
+            let fullScreenWindow = window.open("");
+            fullScreenWindow.document.write(`
+        <img src="${imageSrc}" style="display: block; max-width: 100%; max-height: 100vh; margin: auto;">
+    `);
+            fullScreenWindow.document.body.style.margin = "0";
+        }
+
+    </script>
+
+
+</body>
+
+</html>
